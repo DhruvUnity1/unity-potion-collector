@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527022576688",
+    "project_id": "potioncollector-f79fa",
+    "storage_bucket": "potioncollector-f79fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527022576688:android:2c2890ccc92fb7e42189f5",
+        "android_client_info": {
+          "package_name": "com.dhruv.potioncollector"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBH3t8Ufk2unODB6uSlMJ2KKmI0ECOgny4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ee055e7392a9542bcaa411f65c437e87
+  m_SerializeEntries:
+  - m_GUID: 3c6e3f71cafc34d73a43613db30fe13c
+    m_Address: Assets/Prefabs/Potion_Health.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+  - m_GUID: cd47b192353234f0f9ee04f6e76c7d52
+    m_Address: Assets/Prefabs/Potion_Mana.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+  - m_GUID: 721dd387e9731441a9f2188f43a95a56
+    m_Address: Assets/Prefabs/Potion_Strength.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - potion
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 3b555428a15ad4cf980d0deb063da8f6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 8b8cc69edeee546d0a4a6d365d37e6f0, type: 2}
+    - {fileID: 11400000, guid: 5de51c1d5fb404d86af443f9c8d6e26a, type: 2}
